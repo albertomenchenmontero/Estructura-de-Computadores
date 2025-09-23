@@ -1,5 +1,3 @@
-# Estructura-de-Computadores
-
 # 🧮 Proyecto de Estructura de Computadores – Práctica 1
 ---
 
