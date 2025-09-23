@@ -1,4 +1,4 @@
-# 🧮 Proyecto de Estructura de Computadores – Práctica 1
+# 🧮 Proyecto de Estructura de Computadores
 ---
 
 ## 📂 Contenido del repositorio
