@@ -1,6 +1,6 @@
 # Estructura-de-Computadores
 
-# 🧮 Proyecto de Arquitectura de Computadores – Práctica 1
+# 🧮 Proyecto de Estructura de Computadores – Práctica 1
 ---
 
 ## 📂 Contenido del repositorio
